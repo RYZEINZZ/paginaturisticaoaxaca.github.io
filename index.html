@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oaxaca de Juárez | Cultura, historia y naturaleza</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="menu-fijo">
+    <nav class="contenedor menu-contenido" aria-label="Navegación principal">
+      <a href="#inicio" class="marca">Visita <span>Oaxaca</span></a>
+      <ul class="lista-menu">
+        <li><a href="#inicio" class="enlace-menu activo">Inicio</a></li>
+        <li><a href="#que-ver" class="enlace-menu">Qué ver</a></li>
+        <li><a href="#sobre" class="enlace-menu">Sobre el lugar</a></li>
+        <li><a href="#curiosidades" class="enlace-menu">Curiosidades</a></li>
+        <li><a href="#galeria" class="enlace-menu">Galería</a></li>
+        <li><a href="#datos-practicos" class="enlace-menu">Datos prácticos</a></li>
+        <li><a href="#mapa" class="enlace-menu">Mapa y visitas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="portada">
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Templo_de_Santo_Domingo_de_Guzm%C3%A1n-_2023.jpg"
+        alt="Fachada iluminada del Templo de Santo Domingo de Guzmán en el Centro Histórico de Oaxaca"
+        class="portada-imagen"
+      >
+      <div class="portada-velo" aria-hidden="true"></div>
+
+      <div class="contenedor portada-texto">
+        <span class="portada-pildora">México · Valles Centrales</span>
+        <h1>Oaxaca de Juárez</h1>
+        <p>Tierra de cantera verde, memoria zapoteca y tradiciones vivas que se disfrutan sin prisa.</p>
+        <a href="#que-ver" class="boton-principal">Descubrir qué ver</a>
+      </div>
+    </section>
+
+    <section id="video-intro" class="seccion seccion-suave">
+      <div class="contenedor">
+        <div class="caja-video caja-video-centrada revelar">
+          <div class="cabecera-bloque">
+            <div>
+              <span class="etiqueta">Primer vistazo</span>
+              <h3>Conoce Oaxaca en video</h3>
+            </div>
+            <span class="insignia-dato">Bienvenida</span>
+          </div>
+          <div class="marco-video">
+            <iframe
+              src="https://www.youtube.com/embed/c_j_JbLiRk0"
+              title="Video introductorio sobre Oaxaca"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="que-ver" class="seccion">
+      <div class="contenedor">
+        <span class="etiqueta">Imprescindibles</span>
+        <h2 class="titulo-seccion">Qué ver y hacer en Oaxaca</h2>
+        <p class="subtitulo-seccion">
+          Sitios arqueológicos, paisajes naturales y expresiones artesanales a poca distancia de la ciudad.
+        </p>
+
+        <div class="rejilla-tarjetas">
+          <article class="tarjeta revelar">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/f/f2/Monte_Alb%C3%A1n_archeological_site%2C_Oaxaca.jpg"
+              alt="Gran Plaza de la zona arqueológica de Monte Albán sobre la cima de la montaña en Oaxaca"
+              class="tarjeta-imagen"
+              loading="lazy"
+            >
+            <div class="tarjeta-cuerpo">
+              <h3>Monte Albán</h3>
+              <p>Antigua capital zapoteca situada en lo alto de un cerro, con una vista panorámica del valle y su imponente Gran Plaza.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta revelar">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Hierve_el_agua.JPG"
+              alt="Cascadas petrificadas y pozas minerales de Hierve el Agua en San Lorenzo Albarradas"
+              class="tarjeta-imagen"
+              loading="lazy"
+            >
+            <div class="tarjeta-cuerpo">
+              <h3>Hierve el Agua</h3>
+              <p>Formaciones de carbonato de calcio que semejan cascadas blancas detenidas en la sierra, junto a manantiales minerales.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta revelar">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/4/43/Zona_Arqueol%C3%B3gica_de_Mitla%2C_Oaxaca.jpg"
+              alt="Fachada con tableros de grecas geométricas en la zona arqueológica de Mitla"
+              class="tarjeta-imagen"
+              loading="lazy"
+            >
+            <div class="tarjeta-cuerpo">
+              <h3>Zona Arqueológica de Mitla</h3>
+              <p>Célebre por sus muros decorados con grecas de piedra ensambladas sin mortero, muestra única de arquitectura zapoteca y mixteca.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta revelar">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/b/bf/%C3%81rbol-del-Tule-Oaxaca-Mexico.jpg"
+              alt="Tronco monumental del Árbol del Tule en Santa María del Tule, Oaxaca"
+              class="tarjeta-imagen"
+              loading="lazy"
+            >
+            <div class="tarjeta-cuerpo">
+              <h3>El Árbol del Tule</h3>
+              <p>Un ahuehuete milenario en Santa María del Tule reconocido por poseer uno de los troncos de mayor diámetro en el planeta.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta revelar">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Alebrijes_de_Oaxaca.jpg"
+              alt="Figuras coloridas de alebrijes tallados en madera y pintados a mano en Oaxaca"
+              class="tarjeta-imagen"
+              loading="lazy"
+            >
+            <div class="tarjeta-cuerpo">
+              <h3>Talleres de Alebrijes</h3>
+              <p>En pueblos cercanos como San Martín Tilcajete y Arrazola se tallan en madera de copal figuras fantásticas pintadas a mano.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta revelar">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/5/59/Mole_negro_de_Oaxaca_con_arroz.jpg"
+              alt="Plato tradicional de mole negro oaxaqueño acompañado de arroz y ajonjolí"
+              class="tarjeta-imagen"
+              loading="lazy"
+            >
+            <div class="tarjeta-cuerpo">
+              <h3>Mercados y Gastronomía</h3>
+              <p>Recorrer los mercados Benito Juárez y 20 de Noviembre acerca al chocolate de agua, las tlayudas, el quesillo y el mole negro.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="seccion seccion-suave">
+      <div class="contenedor">
+        <span class="etiqueta">Historia y esencia</span>
+        <h2 class="titulo-seccion">Un mosaico cultural en el corazón del sur</h2>
+
+        <div class="rejilla-historia">
+          <div class="texto-historia revelar">
+            <p>
+              Rodeada por montañas en los Valles Centrales, Oaxaca de Juárez es una ciudad donde conviven
+              raíces zapotecas y mixtecas con arquitectura virreinal labrada en piedra cantera verde.
+              Sus calles empedradas, mercados aromáticos y talleres artesanales conservan oficios heredados
+              durante generaciones.
+            </p>
+            <p>
+              Antes de la fundación de la antigua Antequera en el siglo XVI, las colinas vecinas ya albergaban
+              grandes centros ceremoniales como Monte Albán, capital zapoteca edificada alrededor del año
+              500 a. C. Hoy, el Centro Histórico de Oaxaca y la zona arqueológica de Monte Albán forman parte
+              del Patrimonio Mundial de la UNESCO desde 1987.
+            </p>
+          </div>
+
+          <aside class="resumen-datos revelar" aria-label="Datos generales de Oaxaca">
+            <div class="dato-clave">
+              <strong>1987 · UNESCO</strong>
+              <span>Centro Histórico de Oaxaca y Monte Albán inscritos como Patrimonio Mundial.</span>
+            </div>
+            <div class="dato-clave">
+              <strong>1,550 m s. n. m.</strong>
+              <span>Altitud media en los Valles Centrales, con mañanas frescas y tardes soleadas.</span>
+            </div>
+            <div class="dato-clave">
+              <strong>16 pueblos originarios</strong>
+              <span>Diversidad cultural y lingüística presente en las ocho regiones del estado.</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="curiosidades" class="seccion">
+      <div class="contenedor">
+        <span class="etiqueta">¿Sabías que...?</span>
+        <h2 class="titulo-seccion">Datos curiosos sobre Oaxaca</h2>
+
+        <div class="rejilla-curiosidades">
+          <article class="tarjeta-curiosa revelar">
+            <span class="numero-curioso">01</span>
+            <h3>Origen del nombre</h3>
+            <p>La palabra Oaxaca proviene del náhuatl <em>Huaxyacac</em>, que significa «en la punta o nariz de los huajes», en alusión al árbol de guaje abundante en el valle.</p>
+          </article>
+
+          <article class="tarjeta-curiosa revelar">
+            <span class="numero-curioso">02</span>
+            <h3>La tierra de los siete moles</h3>
+            <p>La cocina tradicional distingue siete variedades emblemáticas: negro, rojo, coloradito, amarillo, verde, chichilo y manchamanteles.</p>
+          </article>
+
+          <article class="tarjeta-curiosa revelar">
+            <span class="numero-curioso">03</span>
+            <h3>Gigante milenario</h3>
+            <p>El Árbol del Tule es un ahuehuete (<em>Taxodium mucronatum</em>) con una circunferencia superior a los 40 metros y una edad estimada de más de dos mil años.</p>
+          </article>
+
+          <article class="tarjeta-curiosa revelar">
+            <span class="numero-curioso">04</span>
+            <h3>Significado de Guelaguetza</h3>
+            <p>El término deriva del zapoteco y alude a la cooperación mutua y al acto de compartir, esencia de su celebración anual de música y danza.</p>
+          </article>
+        </div>
+
+        <div class="caja-video caja-video-centrada apartado-video revelar">
+          <div class="cabecera-bloque">
+            <div>
+              <h3>Cosas que debes saber sobre Oaxaca</h3>
+              <p>Aspectos esenciales sobre su cultura, costumbres y vida cotidiana antes de tu visita.</p>
+            </div>
+            <span class="insignia-dato">Video informativo</span>
+          </div>
+          <div class="marco-video">
+            <iframe
+              src="https://www.youtube.com/embed/tUrVwCBPUpY"
+              title="Cosas que debes saber sobre Oaxaca"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="seccion seccion-suave">
+      <div class="contenedor">
+        <span class="etiqueta">Postales</span>
+        <h2 class="titulo-seccion">Galería de Oaxaca</h2>
+        <p class="subtitulo-seccion">
+          Haz clic sobre cualquier fotografía para ampliarla y conocer su descripción.
+        </p>
+
+        <div class="rejilla-galeria">
+          <button type="button" class="item-galeria revelar">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Templo_de_Santo_Domingo_de_Guzm%C3%A1n-_2023.jpg"
+              alt="Templo de Santo Domingo de Guzmán al caer la tarde en Oaxaca de Juárez"
+              loading="lazy"
+            >
+            <span class="pie-foto-miniatura">Santo Domingo de Guzmán</span>
+          </button>
+
+          <button type="button" class="item-galeria revelar">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Oaxaca_de_Ju%C3%A1rez%2C_Monte_Alb%C3%A1n_18.jpg"
+              alt="Vista del Edificio IV desde la Plataforma Sur en Monte Albán, Oaxaca"
+              loading="lazy"
+            >
+            <span class="pie-foto-miniatura">Plataforma Sur de Monte Albán</span>
+          </button>
+
+          <button type="button" class="item-galeria revelar">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Hierve_el_agua.JPG"
+              alt="Mirador y pozas naturales de Hierve el Agua rodeadas de montañas"
+              loading="lazy"
+            >
+            <span class="pie-foto-miniatura">Manantiales de Hierve el Agua</span>
+          </button>
+
+          <button type="button" class="item-galeria revelar">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/6/65/BestConservedBuilding-Mitla-Oaxaca-Mexico.jpg"
+              alt="Detalle arquitectónico y grecas del Grupo de las Columnas en Mitla"
+              loading="lazy"
+            >
+            <span class="pie-foto-miniatura">Grecas prehispánicas de Mitla</span>
+          </button>
+
+          <button type="button" class="item-galeria revelar">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Panor%C3%A1mica_del_%C3%81rbol_del_Tule.jpg"
+              alt="Vista panorámica de la copa frondosa del Árbol del Tule frente al templo local"
+              loading="lazy"
+            >
+            <span class="pie-foto-miniatura">Panorámica del Árbol del Tule</span>
+          </button>
+
+          <button type="button" class="item-galeria revelar">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Alebrijes_en_Oaxaca.jpg"
+              alt="Exposición artesanal de alebrijes multicolores hechos en madera de copal"
+              loading="lazy"
+            >
+            <span class="pie-foto-miniatura">Arte popular en madera de copal</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Imagen ampliada">
+      <div class="lightbox-contenido">
+        <button type="button" id="cerrar-lightbox" class="lightbox-cerrar" aria-label="Cerrar imagen">Cerrar ✕</button>
+        <img id="lightbox-imagen" class="lightbox-imagen" src="" alt="">
+        <p id="lightbox-descripcion" class="lightbox-descripcion"></p>
+      </div>
+    </div>
+
+    <section id="datos-practicos" class="seccion">
+      <div class="contenedor">
+        <span class="etiqueta">Guía del viajero</span>
+        <h2 class="titulo-seccion">Datos prácticos para tu visita</h2>
+        <p class="subtitulo-seccion">
+          Selecciona cada pestaña para consultar información útil antes de emprender el camino.
+        </p>
+
+        <div class="caja-pestanas revelar">
+          <div class="barra-pestanas" role="tablist" aria-label="Información práctica de viaje">
+            <button type="button" class="boton-pestana activo" role="tab" aria-selected="true" data-objetivo="tab-llegar">Cómo llegar</button>
+            <button type="button" class="boton-pestana" role="tab" aria-selected="false" data-objetivo="tab-epoca">Mejor época</button>
+            <button type="button" class="boton-pestana" role="tab" aria-selected="false" data-objetivo="tab-clima">Clima</button>
+            <button type="button" class="boton-pestana" role="tab" aria-selected="false" data-objetivo="tab-llevar">Qué llevar</button>
+            <button type="button" class="boton-pestana" role="tab" aria-selected="false" data-objetivo="tab-recomendaciones">Recomendaciones</button>
+          </div>
+
+          <div id="tab-llegar" class="panel-pestana activo" role="tabpanel">
+            <h3>Cómo llegar a Oaxaca de Juárez</h3>
+            <ul>
+              <li><strong>Por aire:</strong> El Aeropuerto Internacional Xoxocotlán (OAX) se ubica a unos 25 minutos del Centro Histórico y recibe vuelos nacionales e internacionales.</li>
+              <li><strong>Por carretera:</strong> Desde la Ciudad de México y Puebla se accede por la autopista de cuota 135D (aproximadamente 5 a 6 horas desde CDMX en automóvil o autobús).</li>
+              <li><strong>Hacia la costa:</strong> La autopista Barranca Larga–Ventanilla conecta los Valles Centrales con la costa oaxaqueña en alrededor de 2 horas y media.</li>
+            </ul>
+          </div>
+
+          <div id="tab-epoca" class="panel-pestana" role="tabpanel">
+            <h3>Mejor época para visitar</h3>
+            <ul>
+              <li><strong>Temporada seca (noviembre a abril):</strong> Días despejados ideales para caminar por el centro y visitar sitios arqueológicos.</li>
+              <li><strong>Julio (Guelaguetza):</strong> Mes dedicado a la máxima fiesta cultural del estado, con danzas tradicionales, música y desfiles en los Lunes del Cerro.</li>
+              <li><strong>Finales de octubre y principios de noviembre:</strong> Celebración de Día de Muertos con altares, tapetes de arena y comparsas en barrios como Jalatlaco y Xochimilco.</li>
+            </ul>
+          </div>
+
+          <div id="tab-clima" class="panel-pestana" role="tabpanel">
+            <h3>Clima en los Valles Centrales</h3>
+            <p>
+              El clima es templado semiseco durante gran parte del año, con temperaturas promedio agradables entre 14 °C y 28 °C.
+            </p>
+            <ul>
+              <li><strong>Marzo a mayo:</strong> Los meses más cálidos, con tardes secas que pueden superar los 30 °C.</li>
+              <li><strong>Mayo a octubre:</strong> Temporada de lluvias, principalmente vespertinas, que reverdece la sierra y los valles.</li>
+              <li><strong>Diciembre a febrero:</strong> Días soleados y madrugadas frescas que pueden bajar por debajo de los 10 °C.</li>
+            </ul>
+          </div>
+
+          <div id="tab-llevar" class="panel-pestana" role="tabpanel">
+            <h3>Qué llevar en la maleta</h3>
+            <ul>
+              <li>Calzado cómodo y con buena suela para caminar sobre calles empedradas y senderos arqueológicos.</li>
+              <li>Sombrero o gorra, gafas de sol y protector solar, pues la radiación solar a 1,550 metros de altitud es intensa.</li>
+              <li>Ropa ligera y transpirable para el día, más un suéter o chamarra ligera para la mañana y la noche.</li>
+              <li>Impermeable ligero o paraguas compacto si viajas entre mayo y octubre.</li>
+            </ul>
+          </div>
+
+          <div id="tab-recomendaciones" class="panel-pestana" role="tabpanel">
+            <h3>Recomendaciones locales</h3>
+            <ul>
+              <li>Explora el Centro Histórico a pie: sus andadores peatonales, como Macedonio Alcalá, conectan museos, templos y plazas.</li>
+              <li>Lleva efectivo en billetes pequeños para mercados tradicionales, transporte local y talleres en comunidades cercanas.</li>
+              <li>Pide permiso antes de fotografiar a personas en mercados o festividades y respeta las normas de conservación en zonas arqueológicas.</li>
+              <li>Hidrátate con frecuencia y prueba las aguas frescas tradicionales o nieves artesanales en la plaza de la Soledad.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mapa" class="seccion seccion-suave">
+      <div class="contenedor">
+        <span class="etiqueta">Ubicación y afluencia</span>
+        <h2 class="titulo-seccion">Oaxaca en el mapa y sus visitas anuales</h2>
+        <p class="subtitulo-seccion">
+          Ubica la ciudad en los Valles Centrales y conoce la evolución anual de visitantes en el estado.
+        </p>
+
+        <div class="rejilla-mapa-datos">
+          <article class="tarjeta-mapa revelar">
+            <div class="cabecera-bloque">
+              <div>
+                <h3>Mapa de Oaxaca de Juárez</h3>
+                <p>Centro Histórico y Valles Centrales</p>
+              </div>
+              <span class="insignia-dato">17.06° N, 96.72° O</span>
+            </div>
+
+            <div class="marco-mapa">
+              <iframe
+                title="Mapa de Oaxaca de Juárez en OpenStreetMap"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-96.7550%2C17.0400%2C-96.6950%2C17.0900&amp;layer=mapnik&amp;marker=17.0654%2C-96.7236"
+                loading="lazy"
+              ></iframe>
+            </div>
+
+            <div class="pie-mapa">
+              <span>Zona metropolitana y puntos clave</span>
+              <a
+                class="enlace-mapa"
+                href="https://www.openstreetmap.org/?mlat=17.0654&amp;mlon=-96.7236#map=14/17.0654/-96.7236"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Abrir en OpenStreetMap ↗
+              </a>
+            </div>
+          </article>
+
+          <article class="tarjeta-grafica revelar" aria-label="Gráfica de llegada anual de turistas a Oaxaca">
+            <div class="cabecera-bloque">
+              <div>
+                <h3>Visitas anuales a Oaxaca</h3>
+                <p>Millones de turistas al año (2019–2024)</p>
+              </div>
+              <span class="insignia-dato">2024: 6.06 millones</span>
+            </div>
+
+            <div class="grafica-contenedor" role="img" aria-label="Gráfica de barras: 2019 5.37M, 2020 2.30M, 2021 3.52M, 2022 5.10M, 2023 5.67M, 2024 6.06M">
+              <div class="eje-y" aria-hidden="true">
+                <span>7.5M</span>
+                <span>5.0M</span>
+                <span>2.5M</span>
+                <span>0</span>
+              </div>
+
+              <div class="area-barras">
+                <div class="columna-barra">
+                  <span class="valor-barra">5.37M</span>
+                  <div class="barra-relleno" style="--altura: 71.6%;"></div>
+                </div>
+                <div class="columna-barra">
+                  <span class="valor-barra">2.30M</span>
+                  <div class="barra-relleno" style="--altura: 30.7%;"></div>
+                </div>
+                <div class="columna-barra">
+                  <span class="valor-barra">3.52M</span>
+                  <div class="barra-relleno" style="--altura: 46.9%;"></div>
+                </div>
+                <div class="columna-barra">
+                  <span class="valor-barra">5.10M</span>
+                  <div class="barra-relleno" style="--altura: 68.0%;"></div>
+                </div>
+                <div class="columna-barra">
+                  <span class="valor-barra">5.67M</span>
+                  <div class="barra-relleno" style="--altura: 75.6%;"></div>
+                </div>
+                <div class="columna-barra">
+                  <span class="valor-barra">6.06M</span>
+                  <div class="barra-relleno destacada" style="--altura: 80.8%;"></div>
+                </div>
+              </div>
+
+              <div class="eje-x" aria-hidden="true">
+                <span>2019</span>
+                <span>2020</span>
+                <span>2021</span>
+                <span>2022</span>
+                <span>2023</span>
+                <span>2024</span>
+              </div>
+            </div>
+
+            <p class="fuente-grafica">
+              Fuente: Secretaría de Turismo del Estado de Oaxaca (SECTUR Oaxaca). Cifras totales estatales de llegada de turistas nacionales y extranjeros.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="turismo" class="seccion">
+      <div class="contenedor">
+        <span class="etiqueta">Turismo en Oaxaca</span>
+        <h2 class="titulo-seccion">Recorrido turístico por el destino</h2>
+        <p class="subtitulo-seccion">
+          Una mirada audiovisual a los atractivos, caminos y experiencias turísticas que distinguen a Oaxaca.
+        </p>
+
+        <div class="caja-video caja-video-centrada revelar">
+          <div class="cabecera-bloque">
+            <div>
+              <h3>Oaxaca: turismo, cultura y destinos</h3>
+              <p>Inspiración visual para descubrir sus regiones y atractivos.</p>
+            </div>
+            <span class="insignia-dato">Turismo</span>
+          </div>
+          <div class="marco-video">
+            <iframe
+              src="https://www.youtube.com/embed/RWR_cy9pykY"
+              title="Video sobre turismo en Oaxaca"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor">
+      <h3>Créditos de las fotografías (Wikimedia Commons)</h3>
+      <ul class="lista-creditos">
+        <li>Templo de Santo Domingo de Guzmán: nan palmero (CC BY 2.0).</li>
+        <li>Monte Albán (Gran Plaza): Hajor (CC BY-SA 1.0 / GFDL).</li>
+        <li>Edificio IV desde Plataforma Sur, Monte Albán: LBM1948 (CC BY-SA 4.0).</li>
+        <li>Hierve el Agua: Adrián Cerón (CC BY-SA 3.0).</li>
+        <li>Zona Arqueológica de Mitla: Oscar León Torres / Oscar.lt (CC BY-SA 4.0).</li>
+        <li>Detalle arquitectónico de Mitla y tronco del Árbol del Tule: User:Gengiskanhg (CC BY-SA 3.0 / GFDL).</li>
+        <li>Panorámica del Árbol del Tule: Dacuauhtli (CC BY-SA 4.0).</li>
+        <li>Alebrijes de Oaxaca: Alonzonoriegamx (CC BY-SA 4.0) y Roberto Galland / Rgc1986 (CC BY-SA 4.0).</li>
+        <li>Mole negro de Oaxaca con arroz: ProtoplasmaKid (CC BY-SA 4.0).</li>
+      </ul>
+      <p class="nota-pie">
+        Página informativa de difusión cultural sobre Oaxaca de Juárez, México. Sin fines comerciales.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
